@@ -1,0 +1,23 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+.category{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  height: 20vh;
+  
+}
+.cat{
+text-decoration: none;
+color: white;
+}
+.contact{
+  height: 25vh;
+  margin: 20px;
+  border: 25px;
+}
